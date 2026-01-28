@@ -1,0 +1,154 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+header {
+  background-color: #03538b;
+  color: rgb(248, 246, 246);
+  padding: 15px;
+  text-align: center;
+}
+.navbar {
+  display: flex;
+  background-color: #025598;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navbar > li {
+  position: relative;
+}
+
+.navbar > li > a {
+  display: block;
+  color: rgb(249, 248, 248);
+  padding: 14px 20px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.navbar > li:hover {
+  background-color: #004476;
+}
+.header-left.logo{
+  width:80px;
+  height: 2px;;
+  margin-right:20px;
+
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f4af01;
+  top: 100%;
+  left: 0;
+  min-width: 180px;
+  z-index: 1;
+}
+.dropdown-content li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.dropdown-content li a {
+  padding: 10px;
+  display: block;
+  color: white;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+.content {
+  padding: 20px;
+}
+.section {
+  display: none;
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+}
+
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+}
+.contact-form label {
+  font-weight: bold;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  margin: 6px 0 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.contact-form button {
+  background-color: #005b9f;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background-color: #003d6a;
+}
+
+.ccd{
+ 
+  width: 100%;
+  height: 100%;
+  margin:10px;
+  
+}
+
+
+
+
+.a{list-style: none;}
+.b{list-style: none;}
+.c{list-style: none;}
+.d{list-style: none;}
+.e{list-style: none;}
+.f{list-style: none;}
+.g{list-style: none;}
+.h{list-style: none;}
+.i{list-style: none;}
+.j{list-style: none;}
+.k{list-style: none;}
+.l{list-style: none;}
+.image{
+
+  display: grid;
+  gap:20px;
+  grid-template-columns: repeat(2, 1fr);
+
+}
+
+
+    .scrolling-text-container {
+      width: 100%;
+      overflow: hidden;
+      background-color: #04a2ae; 
+    }
+
+    .scrolling-text {
+      display: inline-block;
+      white-space: nowrap;
+      animation: scroll-left 15s linear infinite;
+      font-size: 18px;
+      color: #020299;
+      padding: 10px;
+    }
+
+    @keyframes scroll-left {
+      0% {
+        transform: translateX(100%);
+      }
+     100% {
+        transform: translateX(-100%);
+      }
+    }
